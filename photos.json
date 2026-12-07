@@ -1,0 +1,52 @@
+[
+    {
+        "file":  "snow-loading-truck.jpg",
+        "subject":  "Погрузка снега в самосвал",
+        "alt":  "Мини-погрузчик New Holland грузит снег в кузов оранжевого самосвала на городской улице",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Snow_removal_in_Moscow_1.jpg",
+        "author":  "Stolbovsky",
+        "license":  "CC BY-SA 3.0",
+        "illustrative":  true
+    },
+    {
+        "file":  "loader-volvo-bm-4200.jpg",
+        "subject":  "Фронтальный погрузчик Volvo BM 4200",
+        "alt":  "Зелёный фронтальный погрузчик Volvo BM 4200 с шильдиком модели на боку",
+        "caption":  "Фото техники указанной модели",
+        "source":  "https://commons.wikimedia.org/wiki/File:Volvo_BM_4200.jpg",
+        "author":  "Bene Riobó",
+        "license":  "CC BY-SA 4.0",
+        "illustrative":  true
+    },
+    {
+        "file":  "loader-volvo-bm-4200-forks.jpg",
+        "subject":  "Погрузчик Volvo BM 4200 с вилами",
+        "alt":  "Зелёный погрузчик Volvo BM 4200 с вилочным захватом стоит у деревянного дома",
+        "caption":  "Фото техники указанной модели",
+        "source":  "https://commons.wikimedia.org/wiki/File:Traktor99.JPG",
+        "author":  "Einarspetz",
+        "license":  "CC BY-SA 3.0",
+        "illustrative":  true
+    },
+    {
+        "file":  "snow-removal-worker.jpg",
+        "subject":  "Уборка снега у здания",
+        "alt":  "Рабочий в зелёной куртке убирает снег лопатой рядом с жёлтым мини-погрузчиком",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:Moscow,_snow_workers,_unmarked_loader_Feb_2026_02.jpg",
+        "author":  "Retired electrician",
+        "license":  "CC0",
+        "illustrative":  true
+    },
+    {
+        "file":  "snow-utilization-loader.jpg",
+        "subject":  "Подача снега в снегоплавильную установку",
+        "alt":  "Фронтальный погрузчик подаёт снег в снегоплавильную установку на городской улице",
+        "caption":  "Иллюстративное фото",
+        "source":  "https://commons.wikimedia.org/wiki/File:B_Serpukhovskaya_14_melting_snow_02.JPG",
+        "author":  "NVO",
+        "license":  "CC BY-SA 3.0",
+        "illustrative":  true
+    }
+]
